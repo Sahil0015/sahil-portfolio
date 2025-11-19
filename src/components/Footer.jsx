@@ -11,7 +11,7 @@ export default function Footer({ darkMode, activeSection, handleNavClick }) {
             href="#home"
             className={`text-2xl font-bold bg-gradient-to-r from-emerald-600 to-teal-700 dark:from-emerald-300 dark:to-teal-200 bg-clip-text text-transparent hover:underline hover:underline-offset-4 transition-all`}
           >
-            Aditya Thodsare
+            Sahil Aggarwal
           </a>
         </div>
 
@@ -35,7 +35,7 @@ export default function Footer({ darkMode, activeSection, handleNavClick }) {
 
         <div className="flex justify-center space-x-6 mb-8">
           <a
-            href="https://www.linkedin.com/in/aditya-thodsare-475366289/"
+            href="https://www.linkedin.com/in/sahil-codes/"
             target="_blank"
             rel="noopener noreferrer"
             className={`p-2 rounded-full transition-all hover:transform hover:-translate-y-1 group ${
@@ -51,7 +51,7 @@ export default function Footer({ darkMode, activeSection, handleNavClick }) {
             <FiLinkedin className="w-5 h-5 group-hover:scale-110 transition-transform" />
           </a>
           <a
-            href="https://github.com/adityathodsare"
+            href="https://github.com/Sahil0015"
             target="_blank"
             rel="noopener noreferrer"
             className={`p-2 rounded-full transition-all hover:transform hover:-translate-y-1 group ${
@@ -73,7 +73,7 @@ export default function Footer({ darkMode, activeSection, handleNavClick }) {
             darkMode ? "text-gray-500" : "text-emerald-800/80"
           }`}
         >
-          &copy; {new Date().getFullYear()} Aditya Thodsare. All rights
+          &copy; {new Date().getFullYear()} Sahil Aggarwal. All rights
           reserved.
         </p>
       </div>

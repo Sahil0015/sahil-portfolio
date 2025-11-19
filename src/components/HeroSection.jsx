@@ -46,7 +46,7 @@ export default function HeroSection({
 
   const openGithub = useCallback(() => {
     window.open(
-      "https://github.com/adityathodsare",
+      "https://github.com/Sahil0015",
       "_blank",
       "noopener,noreferrer"
     );
@@ -54,7 +54,7 @@ export default function HeroSection({
 
   const openLinkedIn = useCallback(() => {
     window.open(
-      "https://www.linkedin.com/in/aditya-thodsare-475366289/",
+      "https://www.linkedin.com/in/sahil-codes/",
       "_blank",
       "noopener,noreferrer"
     );
@@ -441,7 +441,7 @@ export default function HeroSection({
             }`}
           >
             <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
-            Full Stack Developer | IoT Enthusiast
+            Gen AI Enthusiast
           </span>
         </div>
 
@@ -460,13 +460,13 @@ export default function HeroSection({
             animation: "gradientShift 6s ease infinite",
           }}
         >
-          Aditya{" "}
+          Sahil{" "}
           <span
             className={`transition-colors duration-300 ${
               darkMode ? "text-gray-100" : "text-gray-900"
             }`}
           >
-            Thodsare
+            Aggarwal
           </span>
         </h1>
 
@@ -482,7 +482,7 @@ export default function HeroSection({
               darkMode ? "text-gray-300" : "text-gray-700"
             }`}
           >
-            Building scalable web applications with{" "}
+            Building AI Products with {" "}
             <span
               className={`font-semibold bg-gradient-to-r ${
                 darkMode
@@ -490,7 +490,7 @@ export default function HeroSection({
                   : "from-teal-600 to-emerald-600"
               } bg-clip-text text-transparent`}
             >
-              Spring Boot & React
+             LLMs, RAG & Multi-Agent Workflows
             </span>{" "}
             |{" "}
           </span>
@@ -501,7 +501,7 @@ export default function HeroSection({
                 : "from-blue-600 to-indigo-600"
             } bg-clip-text text-transparent`}
           >
-            IoT Enthusiast
+             | Machine Learning & Deep Learning Enthusiast
           </span>
           <span
             className={`transition-colors duration-300 ${
@@ -522,9 +522,7 @@ export default function HeroSection({
               : "opacity-0 transform translate-y-4"
           }`}
         >
-          I craft efficient, user-centric solutions that bridge the gap between
-          technology and business needs, with a passion for creating meaningful
-          digital experiences.
+         I craft practical AI systems—from GenAI to deep learning—that solve real problems and deliver clear, user-centric value.
         </p>
 
         {/* Enhanced CTA buttons */}

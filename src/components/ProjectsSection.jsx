@@ -15,93 +15,82 @@ export default function ProjectsSection({ darkMode }) {
 
   const projects = [
     {
-      id: "safev",
-      title: "SAFE-V",
+      id: "MedGuide — GenAI Health Report Interpreter",
+      title: "MedGuide — GenAI Health Report Interpreter",
       description:
-        "An innovative IoT-based solution for real-time vehicle monitoring and emergency alerts, enhancing driver safety with live location tracking, accident detection, and automated emergency responses.",
-      technologies: ["IoT", "Next.js", "Spring Boot", "MySQL", "WebSocket"],
+        "MedGuide is a GenAI-powered health report interpreter that analyzes medical reports and converts complex medical terms into simple, easy-to-understand language. It helps users quickly understand test results, possible concerns, and recommended next steps.",
+      technologies: ["Agno", "Langchain", "OpenAI Models", "Cohere", "LanceDB","Python"],
       image: "/image.png",
-      githubLink: "https://github.com/adityathodsare/safev-frontend-nextjs",
-      demoLink:
-        "https://safev-frontend-nextjs-jefddhzjj-adityathodsares-projects.vercel.app/",
-      category: "iot",
+      githubLink: "https://github.com/Sahil0015/MedGuide",
+      // demoLink:
+      //   "https://safev-frontend-nextjs-jefddhzjj-adityathodsares-projects.vercel.app/",
+      category: "AI",
     },
     {
-      id: "healthorbit",
-      title: "HealthOrbit AI",
+      id: "TumorNet — Deep Learning Brain Tumor Classifier",
+      title: "TumorNet — Deep Learning Brain Tumor Classifier",
       description:
-        "AI-powered health and fitness platform delivering personalized fitness recommendations and doctor-like symptom analysis. Built on an event-driven microservices architecture with RabbitMQ for asynchronous communication between services (User, Activity, Health, and AI Services). Features include dynamic service discovery with Eureka Server, AI-powered recommendations via Gemini API, and data persistence with MongoDB and PostgreSQL.",
+        "TumorNet is an AI-powered brain tumor classifier that leverages convolutional neural networks to analyze MRI scans and determine tumor categories. It supports radiologists by improving diagnostic speed and accuracy.",
       technologies: [
-        "Spring Boot",
-        "RabbitMQ",
-        "Next.js",
-        "Gemini API",
-        "Microservices",
-        "MongoDB",
-        "PostgreSQL",
-        "Eureka Server",
+        "CNN",
+        "TensorFlow",
+        "Keras",
+        "Scikit-learn",
+        "Python",
+       
       ],
-      image: "/healthorbit.png",
-      githubLinks: [
-        {
-          label: "Frontend",
-          url: "https://github.com/adityathodsare/healthOrbit-Ai",
-        },
-        {
-          label: "Backend",
-          url: "https://github.com/adityathodsare/microservices-project-health-fitness-ai",
-        },
-      ],
-      demoLink:
-        "https://www.linkedin.com/posts/aditya-thodsare-475366289_springboot-microservices-rabbitmq-activity-7349101989458235393-2Av1",
-      architectureLink:
-        "https://app.eraser.io/workspace/bIMvUVxGVW2MvIYOgsOc?origin=share&elements=uKAcreQNH_YZDVULBAVyEA",
-      category: "fullstack",
+      image: "/tunor.png",
+           githubLink: "https://github.com/Sahil0015/MedGuide",
+      // demoLink:
+      //   "https://www.linkedin.com/posts/aditya-thodsare-475366289_springboot-microservices-rabbitmq-activity-7349101989458235393-2Av1",
+      // architectureLink:
+      //   "https://app.eraser.io/workspace/bIMvUVxGVW2MvIYOgsOc?origin=share&elements=uKAcreQNH_YZDVULBAVyEA",
+      category: "AI",
     },
     {
-      id: "printify",
-      title: "Printify",
+      id: "Conversational RAG Document Retrieval System",
+      title: "Conversational RAG Document Retrieval System",
       description:
-        "A web app revolutionizing print shop management with room-based organization, secure document uploads, and anonymous communication. Features include unique rooms for print jobs, secure file sharing via links or direct uploads, and private chat functionality without sharing personal details.",
-      technologies: ["React.js", "Vite", "Spring Boot", "WebSocket", "MongoDB"],
-      image: "/printify.png",
-      githubLink: "https://github.com/adityathodsare/project-Printify",
-      demoLink:
-        "https://www.linkedin.com/posts/aditya-thodsare-475366289_webapp-printify-springboot-activity-7284180807630368768-WPDF",
-      category: "fullstack",
+        "A smart Retrieval-Augmented Generation (RAG) system that allows users to interact with documents through natural conversational queries. It retrieves the most relevant document chunks using vector embeddings and generates accurate, context-aware answers. Designed for fast, scalable, and highly reliable enterprise search workflows.",
+      technologies: ["Python", "LangChain", "ChromaDB", "Groq API", "Streamlit"],
+      image: "/Rag.png",
+      githubLink: "https://github.com/Sahil0015/Conversational_History_RAG_with_PDF",
+      // demoLink:
+      //   "https://www.linkedin.com/posts/aditya-thodsare-475366289_webapp-printify-springboot-activity-7284180807630368768-WPDF",
+      category: "AI",
     },
     {
-      id: "usermanagement",
-      title: "User Management with JWT",
+      id: "Tweets Sentiment Analysis",
+      title: "Tweets Sentiment Analysis",
       description:
-        "A comprehensive user management system implementing JWT authentication with role-based access control. Features secure password handling with encryption, refresh token rotation, and detailed audit logging. The system provides RESTful APIs for user registration, authentication, profile management, and admin functionalities.",
+        "A machine-learning based system that classifies tweets into positive, negative, or neutral sentiments using NLP techniques. It preprocesses noisy Twitter text, extracts linguistic features, and applies trained models for accurate sentiment prediction. Useful for brand monitoring, public opinion tracking, and social media analytics.",
       technologies: [
-        "Spring Security",
-        "Spring Boot",
-        "JWT",
-        "REST APIs",
-        "MySQL",
-        "Hibernate",
+        "Python",
+        "NLTK",
+        "Scikit-Learn",
+        "WorldCLoud",
+        "Matplotlib",
+        "Seaborn",
       ],
       image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+        "sentiment.png",
       githubLink:
-        "https://github.com/adityathodsare/spring-security-user-management-with-JWT",
-      demoLink:
-        "https://www.linkedin.com/posts/aditya-thodsare-475366289_springboot-springsecurity-jwt-activity-7308605498835054596-ANP8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEX_hRkBUWGwS0w62UxlXfQbiWqh9AcGe6I",
-      category: "backend",
+        "https://github.com/Sahil0015/Twitter_Sentiment_Analysis",
+      // demoLink:
+      //   "https://www.linkedin.com/posts/aditya-thodsare-475366289_springboot-springsecurity-jwt-activity-7308605498835054596-ANP8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEX_hRkBUWGwS0w62UxlXfQbiWqh9AcGe6I",
+      category: "AI",
     },
-    {
-      id: "develevate",
-      title: "DevElevate",
-      description:
-        "A modern course platform built with Next.js and TypeScript featuring responsive design, interactive learning tools, and a content management system. Includes features like course progress tracking, interactive coding exercises, and a community discussion forum.",
-      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel", "CMS"],
-      image: "/develevate.png",
-      githubLink: "https://github.com/adityathodsare/devElevate-nexjs-frontend",
-      demoLink: "https://dev-elevate-nexjs-frontend.vercel.app/",
-      category: "frontend",
-    },
+    // {
+    //   id: "develevate",
+    //   title: "DevElevate",
+    //   description:
+    //     "A modern course platform built with Next.js and TypeScript featuring responsive design, interactive learning tools, and a content management system. Includes features like course progress tracking, interactive coding exercises, and a community discussion forum.",
+    //   technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel", "CMS"],
+    //   image: "/develevate.png",
+    //   githubLink: "https://github.com/adityathodsare/devElevate-nexjs-frontend",
+    //   demoLink: "https://dev-elevate-nexjs-frontend.vercel.app/",
+    //   category: "frontend",
+    // },
   ];
 
   const filteredProjects =
@@ -130,7 +119,7 @@ export default function ProjectsSection({ darkMode }) {
         </h2>
         <div className="w-20 sm:w-24 h-1 mx-auto bg-gradient-to-r from-emerald-400 to-teal-400 mb-6 sm:mb-8 rounded-full"></div>
         <p className="text-lg sm:text-xl max-w-3xl mx-auto dark:text-gray-300 text-gray-700 leading-relaxed px-2">
-          Explore my portfolio of innovative solutions across different domains
+          Explore my portfolio of innovative solutions 
         </p>
       </div>
 
@@ -150,7 +139,7 @@ export default function ProjectsSection({ darkMode }) {
         >
           All Projects
         </button>
-        <button
+        {/* <button
           onClick={() => setActiveTab("iot")}
           className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
             activeTab === "iot"
@@ -205,7 +194,7 @@ export default function ProjectsSection({ darkMode }) {
           }`}
         >
           Frontend
-        </button>
+        </button> */}
       </div>
 
       {/* Projects Grid */}

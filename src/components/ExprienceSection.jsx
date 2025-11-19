@@ -76,14 +76,14 @@ export default function ExperienceSection({ darkMode }) {
                         darkMode ? "text-white" : "text-gray-800"
                       }`}
                     >
-                      Java Full Stack Developer Intern
+                      Generative AI Intern
                     </h3>
                     <p
                       className={`text-md sm:text-lg ${
                         darkMode ? "text-emerald-400" : "text-emerald-600"
                       }`}
                     >
-                      Shorat Innovations Pvt Ltd
+                      Infogain
                     </p>
                   </div>
                   <div
@@ -93,7 +93,7 @@ export default function ExperienceSection({ darkMode }) {
                         : "bg-emerald-100 text-emerald-700"
                     }`}
                   >
-                    Jan 2025 - Apr 2025
+                    May 2025 - July 2025
                   </div>
                 </div>
                 <ul
@@ -108,8 +108,7 @@ export default function ExperienceSection({ darkMode }) {
                       }`}
                     ></span>
                     <span>
-                      Developed a content distribution platform using Spring
-                      Boot and React with real-time features via WebSockets
+                      Developed UIBot, an AI assistant that auto-generates UI components and test suites using GPT-4 and LangChain.
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -119,8 +118,8 @@ export default function ExperienceSection({ darkMode }) {
                       }`}
                     ></span>
                     <span>
-                      Implemented Spring Security for robust authentication and
-                      authorization of REST APIs
+                      Designed modular backend with parameterized prompt templates and session memory workflows, enhancing
+                      response consistency and reducing latency .
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -130,8 +129,7 @@ export default function ExperienceSection({ darkMode }) {
                       }`}
                     ></span>
                     <span>
-                      Built React-based course distribution interfaces with
-                      optimized data fetching and state management
+                      Collaborated with senior engineers to refine prompt engineering and context handling, reducing LLM hallucination errors.
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -141,8 +139,8 @@ export default function ExperienceSection({ darkMode }) {
                       }`}
                     ></span>
                     <span>
-                      Designed and optimized backend architectures for seamless
-                      frontend integration
+                      Wrote production-ready, modular code and documented architecture to enable scalable multi-agent integration
+and seamless knowledge transfer.
                     </span>
                   </li>
                 </ul>
@@ -167,14 +165,14 @@ export default function ExperienceSection({ darkMode }) {
                         darkMode ? "text-white" : "text-gray-800"
                       }`}
                     >
-                      Bachelor of Engineering (CGPA: 9.57/10)
+                      Bachelor of Technology
                     </h3>
                     <p
                       className={`text-md sm:text-lg ${
                         darkMode ? "text-emerald-400" : "text-emerald-600"
                       }`}
                     >
-                      Electronics and Telecommunication
+                      Computer Science And Engineering
                     </p>
                   </div>
                   <div
@@ -199,7 +197,7 @@ export default function ExperienceSection({ darkMode }) {
                       }`}
                     ></span>
                     <span>
-                      Coursework in IoT, embedded systems, and web technologies
+                      Coursework in Data Structures and Algo , Database Management and Artifical Intelligence
                     </span>
                   </li>
                   <li className="flex items-start">

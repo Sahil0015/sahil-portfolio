@@ -1,20 +1,11 @@
 import { FiMail, FiPhone, FiMapPin } from "react-icons/fi";
-import { FaReact, FaJava, FaNodeJs, FaGithub, FaDocker } from "react-icons/fa";
-import {
-  SiSpringboot,
-  SiNextdotjs,
-  SiMongodb,
-  SiMysql,
-  SiJavascript,
-  SiIota,
-  SiFigma,
-  SiTailwindcss,
-  SiVivaldi,
-  SiArduino,
-  SiOpenai,
-} from "react-icons/si";
+import { FaReact, FaJava, FaNodeJs, FaGithub, FaDocker, FaAws, FaPython } from "react-icons/fa";
+import { SiMysql, SiPytorch, SiTensorflow, SiScikitlearn, SiCplusplus, SiLangchain, SiKeras } from "react-icons/si";
 import { TbApi } from "react-icons/tb";
-import { IoHardwareChipOutline } from "react-icons/io5";
+import { RiAiGenerate2 } from "react-icons/ri";
+import { PiMathOperationsBold } from "react-icons/pi"; // For NLP / ML generic
+import { DiDatabase } from "react-icons/di"; // For VectorDB
+import { IoHardwareChipOutline } from "react-icons/io5"; // For Deep Learning (chip icon)
 import { motion, useAnimation } from "framer-motion";
 import { useEffect, useRef } from "react";
 import Image from "next/image";
@@ -23,16 +14,27 @@ export default function AboutSection({ darkMode }) {
   const controls = useAnimation();
   const sectionRef = useRef(null);
 
-  // Skill icons mapping
+  // Updated Skill Icons
   const skillIcons = {
-    "Spring Boot": <SiSpringboot className="text-emerald-500" />,
-    "REST APIs": <TbApi className="text-blue-500" />,
-    "React.js": <FaReact className="text-blue-400" />,
-    "Next.js": <SiNextdotjs className="text-gray-800 dark:text-gray-200" />,
-    Java: <FaJava className="text-red-500" />,
-    MySQL: <SiMysql className="text-blue-600" />,
-    MongoDB: <SiMongodb className="text-green-500" />,
-    "Tailwind CSS": <SiTailwindcss className="text-cyan-500" />,
+    "GenAI": <RiAiGenerate2 className="text-purple-500" />,
+    "RAG": <TbApi className="text-blue-500" />,
+    "VectorDB": <DiDatabase className="text-yellow-500" />,
+    "Agno": <RiAiGenerate2 className="text-pink-500" />,
+    "NLP": <PiMathOperationsBold className="text-green-500" />,
+    "Deep Learning": <IoHardwareChipOutline className="text-red-500" />,
+    "Machine Learning": <PiMathOperationsBold className="text-indigo-500" />,
+
+    "PyTorch": <SiPytorch className="text-orange-500" />,
+    "TensorFlow": <SiTensorflow className="text-yellow-600" />,
+    "Keras": <SiKeras className="text-red-400" />,
+    "LangChain": <SiLangchain className="text-blue-700" />,
+    "Transformers": <RiAiGenerate2 className="text-violet-500" />,
+    "Scikit-Learn": <SiScikitlearn className="text-blue-500" />,
+
+    "Python": <FaPython className="text-blue-400" />,
+    "C++": <SiCplusplus className="text-blue-600" />,
+    "MySQL": <SiMysql className="text-blue-700" />,
+    "AWS": <FaAws className="text-orange-500" />,
   };
 
   useEffect(() => {
@@ -131,15 +133,15 @@ export default function AboutSection({ darkMode }) {
               darkMode ? "text-gray-300" : "text-gray-600"
             } leading-relaxed px-2`}
           >
-            I'm a passionate{" "}
+            I'm passionate about building intelligent applications powered by {" "}
             <span
               className={`font-semibold ${
                 darkMode ? "text-emerald-300" : "text-emerald-600"
               }`}
             >
-              Full Stack Developer
+              Generative AI, NLP, and machine learning
             </span>{" "}
-            with expertise in building modern web applications.
+            with experience in RAG pipelines, multi-agent systems, and deep learning models.
           </motion.p>
         </div>
 
@@ -187,17 +189,17 @@ export default function AboutSection({ darkMode }) {
                   {
                     icon: <FiMapPin className="w-5 h-5" />,
                     title: "Location",
-                    content: "Pune/Pimpri-Chinchwad Area, India",
+                    content: "Faridabad/Haryana - Sector 35, India",
                   },
                   {
                     icon: <FiMail className="w-5 h-5" />,
                     title: "Email",
-                    content: "thodsareaditya@gmail.com",
+                    content: "sahilaggarwal1532003@gmail.com ",
                   },
                   {
                     icon: <FiPhone className="w-5 h-5" />,
                     title: "Phone",
-                    content: "8263878470",
+                    content: "9810354362",
                   },
                   {
                     icon: (
@@ -218,7 +220,7 @@ export default function AboutSection({ darkMode }) {
                     ),
                     title: "Education",
                     content:
-                      "Bachelor of Engineering - BE, Electronics and telecommunication engineering (2022-2026)",
+                      "Bachelor of Technology-Computer Science and Engineering (2022-2026)",
                   },
                 ].map((item, index) => (
                   <motion.div
@@ -275,14 +277,25 @@ export default function AboutSection({ darkMode }) {
                 className="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-3"
               >
                 {[
-                  "Spring Boot",
-                  "Java",
-                  "React.js",
-                  "Next.js",
+                  "GenAI",
+                  "RAG",
+                  "VectorDB",
+                  "Agno",
+                  "NLP",
+                  "Deep Learning",
+                  "Machine Learning",
+                  "Pytorch",
+                  "TensorFlow",
+                  "Keras",
+                  "LangChain",
+                  "Transformers",
+                  "Scikit-Learn",
+                  "Python",
+                  "C++",
                   "MySQL",
-                  "REST APIs",
-                  "MongoDB",
-                  "Tailwind CSS",
+                  "AWS"
+
+
                 ].map((skill, index) => (
                   <motion.div
                     key={skill}

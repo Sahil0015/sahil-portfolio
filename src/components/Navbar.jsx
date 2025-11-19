@@ -46,7 +46,7 @@ export default function Navbar({
             {/* Logo */}
             <div className="flex items-center">
               <span className="text-2xl font-bold bg-gradient-to-r from-[#34D399] via-[#A855F7] to-[#F43F5E] bg-clip-text text-transparent animate-gradient">
-                Aditya Thodsare
+                Sahil Aggarwal
               </span>
             </div>
 

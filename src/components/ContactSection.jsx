@@ -140,17 +140,17 @@ export default function ContactSection({ darkMode }) {
                 {
                   icon: <FiPhone className="w-6 h-6" />,
                   label: "Phone",
-                  text: "+91 8263878470",
+                  text: "+91 9810354362",
                 },
                 {
                   icon: <FiMail className="w-6 h-6" />,
                   label: "Email",
-                  text: "thodsareaditya@gmail.com",
+                  text: "sahilaggarwal1532003@gmail.com ",
                 },
                 {
                   icon: <FiMapPin className="w-6 h-6" />,
                   label: "Location",
-                  text: "Pune/Pimpri-Chinchwad Area, India",
+                  text: "Faridabad/Haryana - Sector 35, India",
                 },
               ].map((item, index) => (
                 <div key={index} className="flex items-start">
@@ -192,7 +192,7 @@ export default function ContactSection({ darkMode }) {
               </h4>
               <div className="flex space-x-4">
                 <a
-                  href="https://www.linkedin.com/in/aditya-thodsare-475366289/"
+                  href="https://www.linkedin.com/in/sahil-codes/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`p-3 rounded-xl transition-all hover:transform hover:-translate-y-1 ${
@@ -204,7 +204,7 @@ export default function ContactSection({ darkMode }) {
                   <FiLinkedin className="w-6 h-6" />
                 </a>
                 <a
-                  href="https://github.com/adityathodsare"
+                  href="https://github.com/Sahil0015"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`p-3 rounded-xl transition-all hover:transform hover:-translate-y-1 ${
@@ -256,7 +256,7 @@ export default function ContactSection({ darkMode }) {
               {
                 id: "message",
                 label: "Your Message",
-                placeholder: "Hello Aditya, I'd like to discuss...",
+                placeholder: "Hello Sahil, I'd like to discuss...",
                 type: "textarea",
                 value: formData.message,
                 onChange: handleChange,
